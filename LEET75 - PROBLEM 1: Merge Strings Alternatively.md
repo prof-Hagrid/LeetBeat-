@@ -38,21 +38,19 @@ word1 and word2 consist of lowercase English letters.
 
 <hr>
 #### SOLUTION:
+
 ```java
 import java.util.ArrayList;
 class Solution {
-    
     //char[] res=new char[50];
     public String mergeAlternately(String word1, String word2) {
         StringBuilder res = new StringBuilder(word1.length()+word2.length());
         int i = 0;
-
         while(i<word1.length() || i<word2.length()){
             if(i<word1.length()) res.append(word1.charAt(i));
             if(i<word2.length()) res.append(word2.charAt(i));
             i++;
         }
-
         return res.toString();
     }
 }
