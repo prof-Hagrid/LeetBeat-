@@ -38,7 +38,7 @@ word1 and word2 consist of lowercase English letters.
 
 <hr>
 #### SOLUTION:
-`java
+```java
 import java.util.ArrayList;
 class Solution {
     
@@ -56,4 +56,4 @@ class Solution {
         return res.toString();
     }
 }
-`
+```
