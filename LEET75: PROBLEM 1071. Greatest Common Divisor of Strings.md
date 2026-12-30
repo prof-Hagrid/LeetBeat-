@@ -25,8 +25,10 @@ Constraints:
 str1 and str2 consist of English uppercase letters.
 
 <hr>
-#### Solution:
-``` java
+### Solution:
+
+```java
+
 class Solution {
     public String gcdOfStrings(String str1, String str2) {
         if(!(str1+str2).equals(str2+str1)) return "";
@@ -44,4 +46,5 @@ class Solution {
         return a;
     }
 }
+
 ```
